@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Posting - Desafio DIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Criação de Novo Post</h1>
+        </header>
+        
+        <section id="area-entrada">
+            <h2>O que você tem para compartilhar hoje?</h2>
+            
+            <form id="form-post">
+                <div class="campo">
+                    <label for="input-titulo">Título do Post:</label>
+                    <input type="text" id="input-titulo" name="titulo" required>
+                </div>
+                
+                <div class="campo">
+                    <label for="input-conteudo">Conteúdo:</label>
+                    <textarea id="input-conteudo" name="conteudo" rows="5" required></textarea>
+                </div>
+                
+                <button type="submit" id="btn-submit">
+                    Postar Agora
+                </button>
+            </form>
+        </section>
+
+        <section id="area-saida">
+            <h2>Post Criado (Retorno da API)</h2>
+            <article class="post-renderizado">
+                <h3>Título Retornado:</h3>
+                <h2 id="renderizador-titulo" class="titulo-retorno">Aguardando Post...</h2>
+                
+                <h3>Conteúdo Retornado:</h3>
+                <p id="renderizador-conteudo" class="conteudo-retorno">
+                    Preencha o formulário e clique em "Postar Agora" para simular a criação de um post na API.
+                </p>
+            </article>
+        </section>
+    </main>
+    
+    <script src="main.js"></script>
+</body>
+</html>
